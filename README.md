@@ -103,18 +103,6 @@ A multi-repo monorepo-style ecosystem organized in three layers:
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![pantalipe's GitHub stats](https://github-readme-stats.vercel.app/api?username=pantalipe&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=F7931A&icon_color=F7931A&text_color=c9d1d9)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pantalipe&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=F7931A&text_color=c9d1d9)
-
-</div>
-
----
-
 ## 💡 Principles
 
 ```

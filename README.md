@@ -65,7 +65,9 @@ A multi-repo monorepo-style ecosystem organized in three layers:
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
@@ -120,6 +122,7 @@ conventional commits →  green graph, clean history
 *Building quietly. Shipping slowly. Holding BTC.*
 
 [![GitHub](https://img.shields.io/badge/github-pantalipe-181717?style=flat-square&logo=github)](https://github.com/pantalipe)
+[![Portfolio](https://img.shields.io/badge/portfolio-pantalipe.github.io-F0A500?style=flat-square&logo=githubpages&logoColor=white)](https://pantalipe.github.io)
 [![PandaPoints](https://img.shields.io/badge/dapp-pandapointscoin.com-F7931A?style=flat-square)](https://pandapointscoin.com)
 
 </div>
